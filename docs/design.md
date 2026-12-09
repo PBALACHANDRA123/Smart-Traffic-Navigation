@@ -1,5 +1,3 @@
 # Design
 
-Input → validation or preprocessing → core algorithm → result.
-
-See README for algorithm assumptions and limitations. Unit tests cover selected cases only; no production readiness claim.
+Priority queue, best costs and predecessor map. Nonnegative finite edge weights; caller must provide admissible heuristic with zero at goal. Graph validation scans all edges. Synthetic grid benchmark includes validation; no live GPS or traffic feed.

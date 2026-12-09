@@ -2,13 +2,17 @@
 
 AI-assisted portfolio reconstruction; not original historical source code.
 
-Dijkstra with zero heuristic; A* with a caller-supplied admissible heuristic that is zero at the goal. Edge weights represent travel costs; update them and rerun to model traffic. Node IDs are strings.
+## Scope
+Priority queue, best costs and predecessor map. Nonnegative finite edge weights; caller must provide admissible heuristic with zero at goal. Graph validation scans all edges. Synthetic grid benchmark includes validation; no live GPS or traffic feed.
 
-## Setup
-Python 3.10+. Install dependencies: `pip install -r requirements.txt`.
+## Run locally
+Python 3.11 or compatible environment.
+```sh
+python -m pip install -r requirements.txt
+python -m unittest discover -v
+python demo.py
+python benchmark.py
+```
 
-## Tests
-`python -m unittest -v`
-
-## Documentation
-See docs/design.md. Historical resume metrics are not independently reproduced.
+## Evidence and limitations
+Historical resume metrics are not independently reproduced. See [design](docs/design.md) and [contributions](docs/contributions.md). Local evaluation results are specific to the stated workload and environment.
