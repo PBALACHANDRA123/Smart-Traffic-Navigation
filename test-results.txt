@@ -1,5 +1,0 @@
-Recorded results from the prepared local portfolio package (not a GitHub CI run).
-test_route ... ok
-test_unreachable ... ok
-
-2 tests passed.
